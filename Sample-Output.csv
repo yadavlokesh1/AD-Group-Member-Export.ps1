@@ -1,0 +1,5 @@
+Name,SamAccountName,ObjectClass
+John Doe,jdoe,user
+Sarah Smith,ssmith,user
+IT Support,it_support,group
+Server01$,Server01$,computer
